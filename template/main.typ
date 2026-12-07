@@ -263,7 +263,7 @@ You can specify the columns and rows to put more images as you like.
 = Table
 
 ```typst
-#threee-line-table(
+#three-line-table(
   columns: array, 
   align: auto, 
   headers: array, 
@@ -279,7 +279,7 @@ ex: Symbols and notations are listed in the @SymbolDescription
 ```typst
 Symbols and notations are listed in the @SymbolDescription
 
-#threee-line-table(
+#three-line-table(
   columns: (25%, 60%),  // Set colum width(auto/10%/1ft/1pt)
   headers: ([Symbol], [Explain]),
   bodies: (
@@ -296,7 +296,7 @@ Symbols and notations are listed in the @SymbolDescription
 ) <SymbolDescription>  //ref label
 ```
 
-#threee-line-table(
+#three-line-table(
   columns: (25%, 60%),
   headers: ([Symbol], [Explain]),
   // align: (left, right),
@@ -318,7 +318,7 @@ Symbols and notations are listed in the @SymbolDescription
 ```typst
 Symbols and notations are listed in the @SymbolDescription
 
-#threee-line-table(
+#three-line-table(
   columns: (auto, 60%),
   align: (right, center),  // right/center/left
   headers: ([Symbol], [Explain]),
@@ -336,7 +336,7 @@ Symbols and notations are listed in the @SymbolDescription
 ) <SymbolDescription>  //ref label
 ```
 
-#threee-line-table(
+#three-line-table(
   columns: (auto, 60%),
   align: (right, center),
   headers: ([Symbol], [Explain]),
@@ -498,7 +498,7 @@ Sometimes, images or tables will fly away and left a huge blank place. Use ``` #
 
 ```typst
 #place-here()[
-#threee-line-table(
+#three-line-table(
   columns: 7 * (10%, ),
   headers: ([a], [u], [v], [w], [p], [q], [r]),
   bodies: ([30], [10], [-8], [-2], [0.01], [0.004], [0.001]),
@@ -508,7 +508,7 @@ Sometimes, images or tables will fly away and left a huge blank place. Use ``` #
 ```
 
 #place-here()[
-#threee-line-table(
+#three-line-table(
   columns: 7 * (10%, ),
   headers: ([a], [u], [v], [w], [p], [q], [r]),
   bodies: ([30], [10], [-8], [-2], [0.01], [0.004], [0.001]),

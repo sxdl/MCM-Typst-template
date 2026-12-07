@@ -96,34 +96,28 @@
 
 
 //--------------------------heading---------------------------//
-  let empty-par = par[#box()]
-  let fake-par = context empty-par + v(-measure(empty-par + empty-par).height)
-
   set heading(
     numbering: "1.1 "
   )
 
   show heading: it => [#it #v(4pt)]
   show heading.where(level: 1): it => [#it #v(4pt)]
-  show heading: it => it + fake-par
   
 
 
 //-------------------------paragraph--------------------------//
   set par(
     justify: true, 
-    first-line-indent: 2em
+    first-line-indent: (amount: 2em, all: true)
   )
   
 
   //-------------------------list-----------------------------//
   set list(indent: 1em)
   set enum(indent: 1em)
-  show enum: it => it + fake-par
 
 //--------------------------figure----------------------------//
   set figure(gap: 1em)
-  show figure: it => it + fake-par
 
 //---------------------------image----------------------------//
   set image(width: 70%)
@@ -140,7 +134,6 @@
   
 //---------------------------math-----------------------------//
   set math.equation(numbering: "(1)")
-  show math.equation.where(block: true): it => it + fake-par
 
 
 //-------------------------reference--------------------------//
@@ -153,9 +146,9 @@
     fill: luma(240), inset: (x: 2pt), outset: (y: 3pt), radius: 1pt
   )[#text(size: 10pt)[#it]]
 
-  show raw.where(block: true): it =>  block(
+  show raw.where(block: true): it => block(
     width: 100%, fill: luma(240), inset: 10pt, radius: 3pt, stroke: 0pt, breakable: true
-  )[#it] + fake-par
+  )[#it]
 
   
 //------------------------------------------------------------//
@@ -252,7 +245,7 @@
 }
 
 //---------------------------table----------------------------//
-#let threee-line-table(columns: array, align: auto, headers: array, bodies: array, caption: content) = {
+#let three-line-table(columns: array, align: auto, headers: array, bodies: array, caption: content) = {
   figure(
     table(
         columns: columns,
@@ -267,6 +260,9 @@
     caption: caption
   )
 }
+
+// Deprecated alias kept for backwards compatibility with <= 0.2.2 callers.
+#let threee-line-table = three-line-table
 
 //---------------------------tools----------------------------//
 #let no-indent = context h(-par.first-line-indent.amount)
