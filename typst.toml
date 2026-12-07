@@ -2,6 +2,7 @@
 name = "mcm-scaffold"
 version = "0.2.2"
 entrypoint = "lib.typ"
+compiler = "0.13.0"
 repository = "https://github.com/sxdl/MCM-Typst-template"
 authors = ["LuoQiu <https://github.com/sxdl>"]
 license = "Apache-2.0"
