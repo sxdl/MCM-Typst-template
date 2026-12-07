@@ -63,6 +63,8 @@
     paper: "us-letter",
     margin: (top: 2.54cm, bottom: 2.54cm, left: 2.54cm, right: 2.54cm),
     header: [
+      #set block(spacing: 1.2em)
+      #set par(leading: 0.65em, spacing: 1.2em)
       Team \# #team-control-number
       #h(1fr)
       Page
@@ -86,7 +88,7 @@
     strong(it)
   }
 
-  show heading.where(outlined: false): set align(center)
+  show heading.where(level: 1, outlined: false): set align(center)
   
   outline(
     indent: auto,
